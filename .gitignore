@@ -1,0 +1,9 @@
+# Raw and unpacked mini-program artifacts — keep source of truth out of git.
+*.wxapkg
+unpacked/
+*_unpacked/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
